@@ -5,7 +5,7 @@ Docker is a tool used to package an application with all its dependencies and ru
 
 Simple definition:
 
-Docker creates containers that contain your code, libraries, dependencies, and environment so your application works the same on every machine.
+Docker creates containers that contain your code, libraries, dependenciesand environment so your application works the same on every machine.
 
 Why do we need Docker?
 
