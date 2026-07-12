@@ -9,7 +9,7 @@ Docker creates containers that contain your code, libraries, dependenciesand env
 
 Why do we need Docker?
 
-Imagine you build a FastAPI + ML project.
+Imagine you build a FastAPI + ML project
 
 On your laptop:
 
