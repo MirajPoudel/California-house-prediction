@@ -16,8 +16,7 @@ Scikit-learn 1.5
 Pandas 2
 CUDA drivers
 
-It works.
-
+It works
 But when you send it to a r:
 
 Python 3.10
