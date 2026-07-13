@@ -18,7 +18,7 @@ CUDA drivers
 
 It works.
 
-But when you send it to a server:
+But when you send it to a r:
 
 Python 3.10
 Different package versions
