@@ -16,7 +16,7 @@ Scikit-learn 1.5
 Pandas 2
 CUDA 
 It works
-But when you send it to a r:
+But when you send it to a 
 
 Python 3.10
 Different package versions
