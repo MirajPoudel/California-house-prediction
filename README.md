@@ -15,7 +15,7 @@ FastAPI 0.115
 Scikit-learn 1
 Pandas 2
 CUDA 
-It works
+
 But when you send it to a 
 
 Python 3.10
