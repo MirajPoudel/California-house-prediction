@@ -13,7 +13,7 @@ On your laptop:
 Python 3.12
 FastAPI 0.115
 Scikit-learn 1.5
-Pandas 2.2
+Pandas 2
 CUDA drivers
 
 It works.
