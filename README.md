@@ -14,8 +14,7 @@ Python 3.12
 FastAPI 0.115
 Scikit-learn 1.5
 Pandas 2
-CUDA drivers
-
+CUDA 
 It works
 But when you send it to a r:
 
