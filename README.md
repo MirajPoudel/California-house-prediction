@@ -12,7 +12,7 @@ On your laptop:
 
 Python 3
 FastAPI 0.115
-Scikit-learn 1.5
+Scikit-learn 1
 Pandas 2
 CUDA 
 It works
