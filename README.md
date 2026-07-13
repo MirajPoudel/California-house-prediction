@@ -10,7 +10,7 @@ Why do we need
 Imagine you build a FastAPI + ML 
 On your laptop:
 
-Python 3.12
+Python 3
 FastAPI 0.115
 Scikit-learn 1.5
 Pandas 2
