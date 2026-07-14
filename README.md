@@ -8,7 +8,7 @@ Why do we need
 Imagine you build 
 
 
-Python 3
+
 FastAPI 0.115
 Scikit-learn 1
 
