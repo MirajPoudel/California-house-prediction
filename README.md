@@ -7,7 +7,7 @@ Docker creates containers that contain your codeent so your application works th
 Why do we need 
 Imagine you 
 
-FastAPI 0
+
 Scikit-learn 1
 
 CUDA 
