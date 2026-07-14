@@ -10,8 +10,6 @@ Imagine you
 
 Scikit-learn 1
 
-CUDA 
-
 But when you send it to a 
 
 Python 3.10
