@@ -5,9 +5,7 @@ Docker is a tool used to package an application with all its dependencies and ru
 Simple 
 Docker creates containers that contain your codeent so your application works the same on every machine
 Why do we need 
-Imagine you build 
-
-
+Imagine you 
 
 FastAPI 0
 Scikit-learn 1
