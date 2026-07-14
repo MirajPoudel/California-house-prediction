@@ -7,7 +7,7 @@ Simple
 Docker creates containers that contain your codeent so your application works the same on every machine
 Why do we need 
 Imagine you build 
-On your 
+
 
 Python 3
 FastAPI 0.115
