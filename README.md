@@ -9,7 +9,7 @@ Imagine you build
 
 
 
-FastAPI 0.115
+FastAPI 0
 Scikit-learn 1
 
 CUDA 
