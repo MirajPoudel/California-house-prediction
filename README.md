@@ -11,7 +11,7 @@ Imagine you build
 Python 3
 FastAPI 0.115
 Scikit-learn 1
-Pandas 2
+
 CUDA 
 
 But when you send it to a 
