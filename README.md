@@ -57,7 +57,7 @@ Runs anywhere
 Important Docker Terms
 1. Image
 
-An image is a blueprint/template for creating containers.
+An image is a blueprint/template for creating containe
 
 Example:
 
