@@ -1,5 +1,5 @@
 # commit
-What is
+What
 
 Docker is a tool used to package an application with all its dependencies and run it anywhere cotly
 Simple 
