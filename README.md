@@ -1,6 +1,6 @@
 # commit
 
-Docker is a tool used to package an application with all its dependencies and run it anywhere cotly
+Docker is a tool used to package an application with all dependencies and run it anywhere cotly
 Simple 
 Docker creates containers that contain your codeent sor application works the same on every machine
 Why do we need 
