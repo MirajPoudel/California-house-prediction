@@ -8,7 +8,6 @@ Imagine yo
 Scikit-learn 1
 
 But when you send it to a 
-
 Python 3.10
 Different package versions
 Missing libraries
