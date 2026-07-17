@@ -7,7 +7,7 @@ Imagine yo
 
 Scikit-learn 1
 
-But when you send it to a 
+But when you send it 
 Python 3.10
 Different package versions
 Missing libraries
