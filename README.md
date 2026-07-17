@@ -5,7 +5,7 @@ Docker creates containers that contain your codeent sor application works the sa
 Why do we need 
 Imagine yo
 
-Scikit-learn 1
+Scikit-
 
 But when you send it 
 Python 3.10
