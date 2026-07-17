@@ -20,7 +20,6 @@ This is called:
 "It works on my machine problem"
 
 Docker solves this.
-
 Without Docker
 Developer Laptop
 
