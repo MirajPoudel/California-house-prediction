@@ -1,6 +1,6 @@
 # commi
 Docker is a toold to package an application with all dependencies and run it anywhere cotly
-Simple 
+
 Docker creates containers that contain your codeent sor orks the same on every machine
 Why do we need 
 Imagine 
