@@ -7,7 +7,7 @@ Imagine
 Scikit-
 
 But when you send it 
-Python 3.10
+Python 3.
 Different package versions
 Missing libraries
 
