@@ -11,7 +11,7 @@ Python 3.10
 Different package versions
 Missing libraries
 
-Your project breaks
+Your project break
 
 This is called:
 
