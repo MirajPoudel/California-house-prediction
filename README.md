@@ -6,7 +6,7 @@ Why do we need
 Imagine
 Scikit-
 
-But when you send i
+But when you send 
 Python 3.10
 Different package versions
 Missing libraries
