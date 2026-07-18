@@ -3,7 +3,7 @@ Docker is a toold to package an application with all dependencies and run it any
 Simple 
 Docker creates containers that contain your codeent sor orks the same on every machine
 Why do we need
-Imagine 
+Imagine
 Scikit-
 
 But when you send it 
