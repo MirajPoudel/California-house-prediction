@@ -14,7 +14,7 @@ This is call
 "It works on my machine proble
 Docker solves this.
 Without Docke
-Developer Laptop
+Developer Lapto
 Python
  |
 Packages
