@@ -4,7 +4,7 @@ Simple
 Docker creates containers that contain your codeent sor orks the same on every machine
 Why do we need
 Imagine
-Scikit
+Scik
 
 But when you send 
 Python 3.
