@@ -7,7 +7,7 @@ Imagine
 Scik
 
 But when you send 
-Python 3.
+Python 3
 Different package versions
 Missing librari
 Your project bre
