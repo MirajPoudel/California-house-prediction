@@ -9,7 +9,7 @@ Scikit
 But when you send 
 Python 3.
 Different package versions
-Missing libraries
+Missing librari
 Your project break
 This is called
 "It works on my machine problem"
