@@ -6,7 +6,7 @@ Why do we need
 Imagine
 Scik
 But when you send 
-Different package versions
+Different package versio
 Missing librar
 Your project bre
 This is call
