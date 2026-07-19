@@ -14,7 +14,7 @@ This is call
 Docker solves this.
 Without Docke\
 Developer Lapto
-Pyth
+Pyt
 Packages
  |
 Code
