@@ -17,7 +17,6 @@ This is called
 Docker solves this.
 Without Docker
 Developer Laptop
-
 Python
  |
 Packages
