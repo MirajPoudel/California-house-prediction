@@ -7,7 +7,7 @@ Imagine
 Scik
 But when you send 
 Different package versions
-Missing librari
+Missing librar
 Your project bre
 This is call
 "It works on my machine proble
