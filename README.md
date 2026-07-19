@@ -5,7 +5,6 @@ Docker creates containers that contain your codeent sor orks the same on every m
 Why do we need
 Imagine
 Scik
-
 But when you send 
 Different package versions
 Missing librari
