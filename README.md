@@ -14,7 +14,7 @@ Your project bre
 This is call
 "It works on my machine problem"
 Docker solves this.
-Without Docker
+Without Docke
 Developer Laptop
 Python
  |
