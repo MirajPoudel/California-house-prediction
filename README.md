@@ -15,7 +15,7 @@ Docker solves this.
 Without Docke
 Developer Lapto
 Python
- |
+ 
 Packages
  |
 Code
