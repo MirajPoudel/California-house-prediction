@@ -12,7 +12,6 @@ Your project
 Docker solves this.
 Without
 Developer Lapto
-Pyt
 Packages
  |
 Code
