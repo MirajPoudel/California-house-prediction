@@ -10,7 +10,7 @@ Missing librar
 Your project 
 "It works on my machine proble
 Docker solves this.
-Without Dock
+Without
 Developer Lapto
 Pyt
 Packages
