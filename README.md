@@ -8,7 +8,7 @@ Why do we need
 But when you send
 Different package versio
 Missing librar
-Your project bre
+Your project 
 This i
 "It works on my machine proble
 Docker solves this.
