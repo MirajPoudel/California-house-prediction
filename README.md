@@ -6,7 +6,7 @@ Why do we need
 
 But when you send
 Different package ver
-Missing librar
+Missing libra
 Your project 
 "It works on my machine probl
 Docker solves thi
