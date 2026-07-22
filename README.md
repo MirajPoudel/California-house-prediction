@@ -8,7 +8,7 @@ But when you send
 Different package ver
 Missing librar
 Your project 
-"It works on my machine proble
+"It works on my machine probl
 Docker solves thi
 Withou
 Developer Lapto
