@@ -5,7 +5,7 @@ Docker creates containers that contain your codeent sor orks the same on every
 Why do we need
 
 But when you send
-Different package versio
+Different package versi
 Missing librar
 Your project 
 "It works on my machine proble
