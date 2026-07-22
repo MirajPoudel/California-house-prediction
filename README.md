@@ -9,7 +9,7 @@ Different package vers
 Missing librar
 Your project 
 "It works on my machine proble
-Docker solves this.
+Docker solves this
 Withou
 Developer Lapto
 Packages
