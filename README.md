@@ -16,7 +16,6 @@ Developer
  |
 OS
 
-
 Server
 
 Different Python
