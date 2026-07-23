@@ -14,7 +14,6 @@ Withou
 Developer Lapto
 Packages
  
-
  |
 OS
 
