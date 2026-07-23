@@ -12,7 +12,6 @@ Your project
 Docker solves thi
 Developer 
 
-
  |
 OS
 
