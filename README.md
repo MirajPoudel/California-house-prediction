@@ -13,7 +13,6 @@ Docker solves thi
 Developer 
  |
 OS
-
 Server
 
 Different Python
