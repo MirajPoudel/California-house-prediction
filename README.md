@@ -15,7 +15,7 @@ Developer
 OS
 Server
 
-Different Python
+Different Pytho
  |
 Different package
  |
