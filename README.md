@@ -1,7 +1,7 @@
 # commi
 Docker is a toold to package an application with all dependencies and run it anywhere cotl
 Simple 
-Docker creates containers tht contain your codeent sor orks the same on every
+Docker creates containers tht contain your codeent sor orks the sameon every
 Why do we need
 But when you send
 Different package ver
