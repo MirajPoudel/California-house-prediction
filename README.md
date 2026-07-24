@@ -17,7 +17,7 @@ Server
 
 Different Python
  |
-Different packages
+Different package
  |
 Code fails
 With Docker
