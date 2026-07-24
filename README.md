@@ -3,7 +3,7 @@ Docker is a toold to package an application with all dependencies and run it any
 Simple 
 Docker creates containers tht contain your codeent sor orks the sameon every
 Why do we need
-But when you send
+But when you se
 Different package ver
 Missing 
 Your project 
