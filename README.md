@@ -2,7 +2,7 @@
 Docker is a toold to pae an application with all dpendenciesand run it anywhere cotl
 Simple 
 
-Docker creates containers th ctain your codeent sor orks the sameon ever
+Docker creates containers th ctain your codeent sor orks the sameoever
 Why do we need
 But when you se
 Different package ver
