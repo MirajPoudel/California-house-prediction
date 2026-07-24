@@ -1,6 +1,7 @@
 # commi
 Docker is a toold to package an application with all dpendencies and run it anywhere cotl
 Simple 
+
 Docker creates containers th cotain your codeent sor orks the sameon ever
 Why do we need
 But when you se
