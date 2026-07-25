@@ -4,7 +4,7 @@ Simple
 
 Docker creates containers th ctain your codeent sor orks the sameoever
 Why do we nee
-But when you se
+But when you s
 Different package ver
 Missing 
 Your project 
