@@ -7,7 +7,7 @@ Docker creates containers th ctain your codeent sor orks the sameoever
 But when you s
 Different package ve
 Missing 
-Your project 
+Your
 "It works on my machine
 Docker solves thi
 Developer 
