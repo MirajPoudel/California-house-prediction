@@ -10,7 +10,7 @@ Missing
 Your
 "It works on my machine
 Docker solves thi
-Developer 
+
  
 OS
 Server
