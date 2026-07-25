@@ -5,7 +5,7 @@ Simple
 Docker creates containers th ctain your codeent sor orks the sameoever
 Why do we nee
 But when you s
-Different package ver
+Different package ve
 Missing 
 Your project 
 "It works on my machine
