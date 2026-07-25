@@ -8,7 +8,7 @@ But when you s
 Different package ver
 Missing 
 Your project 
-"It works on my machine 
+"It works on my machine
 Docker solves thi
 Developer 
  
