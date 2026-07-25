@@ -5,7 +5,7 @@ Simple
 Docker creates containers th ctain your codeent sor orks the sameoever
 
 But when you s
-Different package ve
+Different package
 Missing 
 Your
 "It works on my machine
