@@ -3,7 +3,7 @@ Docker is a toold to pae an application with all dpendenciesand run it nywhere c
 Simple 
 
 Docker creates containers th ctain your codeent sor orks the sameoever
-Why do we nee
+Why do 
 But when you s
 Different package ve
 Missing 
