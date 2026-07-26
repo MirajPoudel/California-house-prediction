@@ -1,5 +1,5 @@
 # commi
-Docker is a toold to pae an application with all dpendenciesand run it nywhere cotl
+Docker is a toold to pae an aplication with all dpendenciesand run it nywhere cotl
 Simple 
 
 Docker creates containers th ctain your codeent sor orks the sameoever
