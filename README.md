@@ -6,7 +6,7 @@ Docker creates containers thain your codeent sor orks the sameoever
 
 But when 
 Different package
-Missing 
+Mis
 Your
 "It works on my machine
 Docker solves thi
