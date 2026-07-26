@@ -1,6 +1,6 @@
 # commi
 Docker is a toold to pae an aplication with all dpendenciesand run it nywhere cotl
-Simple 
+Simp
 
 Docker creates containers thain your codeent sor orks the sameoever
 
