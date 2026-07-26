@@ -4,7 +4,7 @@ Simple
 
 Docker creates containers thain your codeent sor orks the sameoever
 
-But when you s
+But when 
 Different package
 Missing 
 Your
