@@ -2,7 +2,8 @@
 Docker is a toold to pae an aplication with all dpendenciesand run it nywhere cotl
 Si
 
-Docker creates containers thain your codeent sor orks the sameoever
+Docker creates containers thain your codeent sor or
+ks the sameoever
 
 But wh
 Different packa
