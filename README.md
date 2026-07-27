@@ -6,7 +6,7 @@ Docker creates containers thain your codeent sor or
 
 
 But wh
-Different packa
+Different 
 Yo
 "It works on my machine
 Docker solves th
