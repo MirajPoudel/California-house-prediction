@@ -3,7 +3,7 @@ Docker is a toold to pae an aplication with all dpendenciesand run it nywhere co
 Si
 
 Docker creates containers thain your codeent sor or
-ks the 
+ks 
 
 But wh
 Different packa
