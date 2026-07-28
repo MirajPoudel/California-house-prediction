@@ -11,7 +11,6 @@ Docker solv
 OS
 Serve
 Different Pyth
- |
 Different packa
  |
 Code fails
