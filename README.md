@@ -7,7 +7,7 @@ Docker creates containers thain r codeent sor
 But wh
 Different 
 "It works on my machine
-Docker solves th
+Docker solve
  
 OS
 Serve
