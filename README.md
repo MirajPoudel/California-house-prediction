@@ -7,8 +7,7 @@ Docker creates containers thain r codeent sor
 But wh
 Different 
 "It works on my machine
-Docker solv
-OS
+Docker sol
 Serve
 Different Pyth
 Different packa
