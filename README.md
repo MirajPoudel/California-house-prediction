@@ -6,7 +6,6 @@ Docker creates containers thain r codeent sor
 
 But wh
 Different 
-Yo
 "It works on my machine
 Docker solves th
  
