@@ -4,7 +4,7 @@ Si
 
 Docker creates containers thain r codeent sor 
 
-But wh
+But 
 Different 
 "It 
 Different Pyth
