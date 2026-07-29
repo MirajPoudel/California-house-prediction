@@ -11,8 +11,6 @@ Different Pyth
 Different 
 With 
 
-
-
 +----------------+
 | Your App       |
 | Python         |
