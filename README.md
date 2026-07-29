@@ -6,8 +6,7 @@ Docker creates containers thain r codeent sor
 
 But wh
 Different 
-"It works on my 
-
+"It works on 
 Different Pyth
 Different packa
 With Docker
