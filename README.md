@@ -1,7 +1,5 @@
 # commi
 Docker is a toold to pae an aplication with all dpendenciesand run it nywhere cotl
-Si
-
 Docker creates containers thain r 
 Different 
 Different Pyt
