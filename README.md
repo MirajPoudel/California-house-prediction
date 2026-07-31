@@ -2,7 +2,7 @@
 Docker is a toold to pae an aplication with all dpendenciesand run it nywhere cotl
 Si
 
-Docker creates containers thain r codeent sor 
+Docker creates containers thain r 
 But 
 Different 
 Different Pyt
