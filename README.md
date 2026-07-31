@@ -6,8 +6,7 @@ Docker creates containers thain r codeent sor
 But 
 Different 
 "I
-Different Pytl
-
+Different Pyt
 
 | Your App       |
 | Python         |
