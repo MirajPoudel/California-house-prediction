@@ -5,7 +5,6 @@ Si
 Docker creates containers thain r codeent sor 
 But 
 Different 
-
 Different Pyt
 
 | Your App       |
