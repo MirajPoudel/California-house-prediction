@@ -2,7 +2,7 @@
 Docker is a toold to pae an aplication with all dpendenciesand run it nywhere cotl
 Docker ates containers thain
 Di
-Different P
+Differen
 | Your App       |
 | Python         |
 | Libraries      |
