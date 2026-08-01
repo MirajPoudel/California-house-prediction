@@ -17,7 +17,7 @@ An image is a blueprint/template for creating containe
 
 Example:
 
-FastAPI Image
+FastAPI e
 
 Contains:
 - Python
