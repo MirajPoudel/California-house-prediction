@@ -9,7 +9,7 @@ Differen
 | Dependencies   |
 
 
-Important Docker Terms
+Important Docker 
 
 
 An image is a blueprint/template for creating containe
