@@ -9,7 +9,6 @@ Differen
 | Dependencies   |
 
 
-Important 
 
 
 An image is a blueprint/template for creating containe
