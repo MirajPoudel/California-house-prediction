@@ -7,7 +7,6 @@ Differen
 | Python         |
 | Libraries      |
 | Dependencies   |
-+----------------
 
 Runs anywhere
 Important Docker Terms
