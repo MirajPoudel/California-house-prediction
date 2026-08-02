@@ -8,7 +8,7 @@ Differen
 | Libraries      |
 | Dependencies   |
 
-Runs anywhere
+
 Important Docker Terms
 
 
