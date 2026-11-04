@@ -8,9 +8,7 @@ Differen
 | Libraries      |
 | Dependencies   |
 
-An image is a blueprint/template for creating containe
-
-
+An image is a blueprint/template for creating conta
 
 FastAPI
 Contains:
