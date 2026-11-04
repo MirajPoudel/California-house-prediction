@@ -26,7 +26,7 @@ A container is a running instance of an image.
 
 Think:
 
-Image → Container
+Image → Contai
 Class → Object
 
 Example:
