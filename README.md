@@ -10,7 +10,6 @@ Differen
 
 An image is a blueprint/template for creating conta
 
-FastAPI
 Contains:
 - Pyth
 - FastAPI
