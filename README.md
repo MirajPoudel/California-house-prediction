@@ -13,8 +13,7 @@ Contains:
 - Pyth
 - FastAPI
 - Uvicorn
-- Your code
-
+- Your cod
 Think:
 
 Image = Class
