@@ -6,8 +6,7 @@ Differen
 | Your App       |
 | Python         |
 | Libraries      |
-| Dependencies   |
-
+| Dependencies
 An image is a blueprint/template for creating cont
 Contains:
 - Pyth
