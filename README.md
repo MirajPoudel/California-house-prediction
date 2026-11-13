@@ -8,8 +8,7 @@ Differen
 | Libraries      |
 | Dependencies   |
 
-An image is a blueprint/template for creating conta
-
+An image is a blueprint/template for creating cont
 Contains:
 - Pyth
 - FastAPI
